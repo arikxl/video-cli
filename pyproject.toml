@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "video-cli"
+version = "1.0.0"
+description = "Simple CLI wrapper around yt-dlp to download videos with a single command"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "yt-dlp>=2024.1.0",
+]
+
+[project.scripts]
+video = "video_dl.cli:main"
